@@ -1,0 +1,9 @@
+.footer-wrap {
+  background: #030406;
+  border-top: 1px solid var(--border-glass);
+  padding: 30px 0;
+  margin-top: auto;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
